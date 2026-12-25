@@ -1,0 +1,26 @@
+# Local generated artifacts only; this is a source/evidence snapshot.
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.log
+*.tsv
+*.bin
+*.esp
+*.esm
+*.esl
+*.ba2
+*.enable
+*.tmp
+*.ini
+*.toml
+__pycache__/
+local-private/
+lean-plan.hpp
+allocator-signatures.hpp
+test-raw-add.hpp
+guard-transforms.hpp
+native-prefixes.hpp
+lean-plan-manifest.json
